@@ -69,12 +69,12 @@
         "en": "Aegis Redeemer",
         "zh_Hans": "圣盾 救赎者"
     },
-    "vehicle_NameAEGS_Retaliator_Bomber": {
+    "vehicle_NameAEGS_Retaliator": {
         "uex_ids": [
-            "v-167"
+            "v-166"
         ],
-        "en": "Aegis Retaliator Bomber",
-        "zh_Hans": "圣盾 报复者 轰炸"
+        "en": "Aegis Retaliator",
+        "zh_Hans": "圣盾 报复者"
     },
     "vehicle_NameAEGS_Sabre": {
         "uex_ids": [
@@ -103,6 +103,13 @@
         ],
         "en": "Aegis Sabre Peregrine",
         "zh_Hans": "圣盾 军刀 游隼"
+    },
+    "vehicle_NameAEGS_Tiburon": {
+        "uex_ids": [
+            "v-285"
+        ],
+        "en": "Aegis Tiburon",
+        "zh_Hans": "圣盾 狂鲨"
     },
     "vehicle_NameAEGS_Vanguard": {
         "uex_ids": [
@@ -150,7 +157,7 @@
         "uex_ids": [
             "v-30"
         ],
-        "en": "Anvil Ballista",
+        "en": "Anvil HM6 Ballista",
         "zh_Hans": "铁砧 弩炮"
     },
     "vehicle_NameANVL_C8_Pisces": {
@@ -185,7 +192,7 @@
         "uex_ids": [
             "v-44"
         ],
-        "en": "Anvil Centurion",
+        "en": "Anvil HM6 Centurion",
         "zh_Hans": "铁砧 百夫长"
     },
     "vehicle_NameANVL_Gladiator": {
@@ -241,7 +248,7 @@
         "uex_ids": [
             "v-177"
         ],
-        "en": "Anvil Spartan",
+        "en": "Anvil HM6 Spartan",
         "zh_Hans": "铁砧 斯巴达"
     },
     "vehicle_NameANVL_Terrapin": {
@@ -552,12 +559,33 @@
         "en": "Drake Herald",
         "zh_Hans": "德雷克 信使"
     },
+    "vehicle_NameDRAK_Ironclad": {
+        "uex_ids": [
+            "v-230"
+        ],
+        "en": "Drake Ironclad",
+        "zh_Hans": "德雷克 铁甲"
+    },
+    "vehicle_NameDRAK_Ironclad_Assault": {
+        "uex_ids": [
+            "v-231"
+        ],
+        "en": "Drake Ironclad Assault",
+        "zh_Hans": "德雷克 铁甲 突袭"
+    },
     "vehicle_NameDRAK_Mule": {
         "uex_ids": [
             "v-127"
         ],
         "en": "Drake Mule",
         "zh_Hans": "德雷克 骡"
+    },
+    "vehicle_NameDRAK_Pitbull,P": {
+        "uex_ids": [
+            "v-282"
+        ],
+        "en": "Drake Pitbull",
+        "zh_Hans": "德雷克 斗牛犬"
     },
     "vehicle_NameDRAK_Vulture": {
         "uex_ids": [
@@ -614,6 +642,20 @@
         ],
         "en": "Gatac Syulen",
         "zh_Hans": "盖塔克 速伦"
+    },
+    "vehicle_NameGAMA_Tyilui": {
+        "uex_ids": [
+            "v-287"
+        ],
+        "en": "Gatac Tyilui",
+        "zh_Hans": "盖塔克 缇律"
+    },
+    "vehicle_NameGLSN_Basher": {
+        "uex_ids": [
+            "v-289"
+        ],
+        "en": "Grey's Basher",
+        "zh_Hans": "格雷黑市 重锤"
     },
     "vehicle_NameGLSN_Shiv": {
         "uex_ids": [
@@ -860,6 +902,13 @@
         "en": "MISC Starlancer TAC",
         "zh_Hans": "武藏 星际枪骑兵 TAC"
     },
+    "vehicle_NameMISC_Starlite": {
+        "uex_ids": [
+            "v-284"
+        ],
+        "en": "MISC Starlite",
+        "zh_Hans": "武藏 星光"
+    },
     "vehicle_NameMRAI_Guardian": {
         "uex_ids": [
             "v-238"
@@ -978,6 +1027,13 @@
         ],
         "en": "Origin M50 Interceptor",
         "zh_Hans": "起源 M50 截击机"
+    },
+    "vehicle_NameORIG_M80": {
+        "uex_ids": [
+            "v-283"
+        ],
+        "en": "Origin M80",
+        "zh_Hans": "起源 M80"
     },
     "vehicle_NameORIG_X1": {
         "uex_ids": [
