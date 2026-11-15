@@ -1852,9 +1852,9 @@
     "ClassName": "ANVL_Liberator",
     "Name": "Anvil Liberator",
     "Manufacturer": "Anvil Aerospace",
-    "Career": "Support",
-    "Role": "Transporter",
-    "Size": 5,
+    "Career": "Transporter",
+    "Role": "Light Carrier",
+    "Size": 6,
     "Cargo": 400,
     "Type": "Ship",
     "CommLink": {
@@ -1863,7 +1863,7 @@
       "Url": "https://robertsspaceindustries.com/comm-link/transmission/18353-Anvil-Liberator"
     },
     "ProgressTracker": {
-      "Status": "Concept",
+      "Status": "Released",
       "IsOnPT": false,
       "ID": null
     },
@@ -1874,7 +1874,9 @@
       "Buy": 575
     },
     "PU": {
-      "HasPerf": false,
+      "Patch": "4.10.3",
+      "Date": "2026-11-12",
+      "HasPerf": true,
       "IsPTUOnly": false,
       "Buy": null
     }
@@ -3960,6 +3962,40 @@
     }
   },
   {
+    "ClassName": "DRAK_Marauder",
+    "Name": "Drake Marauder",
+    "Manufacturer": "Drake Interplanetary",
+    "Career": "Combat",
+    "Role": "Medium Fighter",
+    "Size": 2,
+    "Cargo": 0,
+    "Type": "Ship",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "Released",
+      "Patch": "4.10.3",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": "4.10.3",
+      "Date": "2026-11-12",
+      "HasPerf": true,
+      "IsPTUOnly": false,
+      "Buy": null
+    }
+  },
+  {
     "ClassName": "DRAK_Mule",
     "Name": "Drake Mule",
     "Manufacturer": "Drake Interplanetary",
@@ -4258,6 +4294,40 @@
       "HasPerf": true,
       "IsPTUOnly": false,
       "Buy": 3260250
+    }
+  },
+  {
+    "ClassName": "GAMA_Hyun",
+    "Name": "Gatac Hyun",
+    "Manufacturer": "Gatac Manufacture",
+    "Career": "Generalist",
+    "Role": "Generalist",
+    "Size": 5,
+    "Cargo": 32,
+    "Type": "Ship",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "Released",
+      "Patch": "4.10.3",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": "4.10.3",
+      "Date": "2026-11-12",
+      "HasPerf": true,
+      "IsPTUOnly": false,
+      "Buy": null
     }
   },
   {
@@ -7172,7 +7242,7 @@
     "Name": "RSI Galaxy",
     "Manufacturer": "Roberts Space Industries",
     "Career": "Support",
-    "Role": "Multi-Role",
+    "Role": "Modular",
     "Size": 5,
     "Cargo": 64,
     "Type": "Ship",
@@ -7182,7 +7252,7 @@
       "Url": "https://robertsspaceindustries.com/comm-link/transmission/18836-RSI-Galaxy"
     },
     "ProgressTracker": {
-      "Status": "Concept",
+      "Status": "Released",
       "IsOnPT": false,
       "ID": null
     },
@@ -7190,10 +7260,12 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": 380
+      "Buy": 400
     },
     "PU": {
-      "HasPerf": false,
+      "Patch": "4.10.3",
+      "Date": "2026-11-12",
+      "HasPerf": true,
       "IsPTUOnly": false,
       "Buy": null
     }
@@ -7565,7 +7637,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": null
+      "Buy": 45
     },
     "PU": {
       "Patch": "4.10.2",

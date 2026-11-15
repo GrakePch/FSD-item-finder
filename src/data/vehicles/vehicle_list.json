@@ -2524,7 +2524,7 @@
     "IsSpaceship": true,
     "Armor": {
       "Durability": {
-        "Health": 87516,
+        "Health": 72930,
         "DamageMultipliers": {
           "Physical": 0.81,
           "Energy": 1.21,
@@ -2535,8 +2535,8 @@
         }
       },
       "DamageDeflection": {
-        "Physical": 554,
-        "Energy": 485,
+        "Physical": 528,
+        "Energy": 462,
         "Distortion": 0
       },
       "DamageMultipliers": {
@@ -3021,7 +3021,7 @@
     },
     "Buffs": {
       "Salvage": {
-        "Buffer": 240,
+        "Buffer": 448,
         "SpeedMultiplier": 10,
         "RadiusMultiplier": 2.18,
         "ExtractionEfficiency": 0.55
@@ -5138,7 +5138,7 @@
     "WeaponCrew": 1,
     "OperationsCrew": 0,
     "Mass": 238070.26,
-    "ComponentsMass": 17878,
+    "ComponentsMass": 18198,
     "Dimensions": {
       "Length": 38.5,
       "Width": 40,
@@ -5337,7 +5337,7 @@
     "BaseLoadout": {
       "TotalShieldHP": 21120,
       "PilotBurstDPS": 3403,
-      "TurretsBurstDPS": 660,
+      "TurretsBurstDPS": 1125,
       "TotalMissilesDmg": 24560
     },
     "Insurance": {
@@ -5366,7 +5366,7 @@
     "WeaponCrew": 1,
     "OperationsCrew": 0,
     "Mass": 230404,
-    "ComponentsMass": 19087,
+    "ComponentsMass": 19162,
     "Dimensions": {
       "Length": 38.5,
       "Width": 40,
@@ -5594,7 +5594,7 @@
     "WeaponCrew": 1,
     "OperationsCrew": 0,
     "Mass": 217870,
-    "ComponentsMass": 27082,
+    "ComponentsMass": 27402,
     "Dimensions": {
       "Length": 38.5,
       "Width": 40,
@@ -5793,7 +5793,7 @@
     "BaseLoadout": {
       "TotalShieldHP": 21120,
       "PilotBurstDPS": 4553,
-      "TurretsBurstDPS": 660,
+      "TurretsBurstDPS": 1125,
       "TotalMissilesDmg": 11760
     },
     "Insurance": {
@@ -5822,7 +5822,7 @@
     "WeaponCrew": 1,
     "OperationsCrew": 0,
     "Mass": 225970,
-    "ComponentsMass": 16506,
+    "ComponentsMass": 17276,
     "Dimensions": {
       "Length": 38.5,
       "Width": 40,
@@ -6021,7 +6021,7 @@
     "BaseLoadout": {
       "TotalShieldHP": 14960,
       "PilotBurstDPS": 1775,
-      "TurretsBurstDPS": 405,
+      "TurretsBurstDPS": 608,
       "TotalEMPDmg": 3300,
       "TotalMissilesDmg": 24560
     },
@@ -6492,8 +6492,8 @@
   {
     "Reference": "a04a1503-ac5c-4520-bc22-4b1a1a198eff",
     "ClassName": "ANVL_Ballista",
-    "Name": "Anvil Ballista",
-    "Description": "Keep your airspace clear of danger with the Anvil Ballista. Originally designed to defend outposts from Vanduul attacks, this mobile missile defense system packs a powerful loadout, allowing the Ballista to stand firm against any threat, whether it arrives by air or land.",
+    "Name": "Anvil HM6 Ballista",
+    "Description": "Keep your airspace clear of danger with the Anvil HM6 Ballista. Originally designed to defend outposts from Vanduul attacks, this mobile missile defense system packs a powerful loadout, allowing the Ballista to stand firm against any threat, whether it arrives by air or land.",
     "Career": "Combat",
     "Role": "Anti-Air",
     "Size": 4,
@@ -7294,7 +7294,7 @@
     "WeaponCrew": 4,
     "OperationsCrew": 0,
     "Mass": 3275858,
-    "ComponentsMass": 344045,
+    "ComponentsMass": 343675,
     "Dimensions": {
       "Length": 126.5,
       "Width": 76.5,
@@ -7525,8 +7525,8 @@
   {
     "Reference": "27515ffd-04df-413f-8533-34612d906c7d",
     "ClassName": "ANVL_Centurion",
-    "Name": "Anvil Centurion",
-    "Description": "Built on Anvil's popular Atlas Platform, the Centurion presents a tactical solution for short-range anti-aircraft operations. Thanks to the Centurion’s custom energy-based AA turret, your forces can establish ground superiority by assuring immediate threats from above are dealt with quickly and efficiently.",
+    "Name": "Anvil HM6 Centurion",
+    "Description": "Built on Anvil's popular HM6 Platform, the Centurion presents a tactical solution for short-range anti-aircraft operations. Thanks to the Centurion’s custom energy-based AA turret, your forces can establish ground superiority by assuring immediate threats from above are dealt with quickly and efficiently.",
     "Career": "Combat",
     "Role": "Anti-Air",
     "Size": 4,
@@ -11255,6 +11255,260 @@
     }
   },
   {
+    "Reference": "609ce4ca-0f46-44a5-b6d3-2c2f87417126",
+    "ClassName": "ANVL_Liberator",
+    "Name": "Anvil Liberator",
+    "Description": "Anvil continues its tradition of excellence with the Liberator, an open-air vehicle carrier that applies the tradition of long-range transport to a smaller scale. Designed to be as capable as similarly spec’d military carriers but tailored to the civilian market, the Liberator puts your fleet on the front lines of any operation.",
+    "Career": "Transporter",
+    "Role": "Light Carrier",
+    "Size": 6,
+    "Cargo": {
+      "CargoGrid": 400,
+      "CargoContainers": 0,
+      "Storage": 0
+    },
+    "Crew": 2,
+    "WeaponCrew": 3,
+    "OperationsCrew": 0,
+    "Mass": 4151386,
+    "ComponentsMass": 97225,
+    "Dimensions": {
+      "Length": 119,
+      "Width": 67,
+      "Height": 25
+    },
+    "IsSpaceship": true,
+    "Armor": {
+      "Durability": {
+        "Health": 38000,
+        "DamageMultipliers": {
+          "Physical": 0.86,
+          "Energy": 1.22,
+          "Distortion": 1,
+          "Thermal": 1,
+          "Biochemical": 1,
+          "Stun": 1
+        }
+      },
+      "DamageDeflection": {
+        "Physical": 450,
+        "Energy": 380,
+        "Distortion": 0
+      },
+      "DamageMultipliers": {
+        "Physical": 0.75,
+        "Energy": 0.6,
+        "Distortion": 1
+      },
+      "SignalMultipliers": {
+        "Electromagnetic": 1,
+        "Infrared": 1,
+        "CrossSection": 1
+      }
+    },
+    "Hull": {
+      "PenetrationDamageMultiplier": {
+        "Fuse": 0.7,
+        "Component": 0.8
+      },
+      "StructureHealthPoints": {
+        "VitalParts": {
+          "body": 150000
+        },
+        "Parts": {
+          "dbr_armour_plating_rear_top_right": 4000,
+          "dbr_armour_plating_rear_side_right": 4000,
+          "dbr_armour_plating_rear_top_left": 4000,
+          "dbr_armour_plating_rear_side_left": 4000,
+          "dbr_armour_plating_mid_top_right": 4000,
+          "dbr_armour_plating_mid_top_left": 4000,
+          "dbr_armour_plating_mid_side_right": 7000,
+          "dbr_armour_plating_mid_side_left": 7000,
+          "dbr_armour_plating_mid_outer_right": 5000,
+          "dbr_armour_plating_mid_outer_left": 5000,
+          "nose_left": 12000,
+          "dbr_mandible_middle_left": 3000,
+          "nose_right": 12000,
+          "dbr_mandible_middle_right": 3000,
+          "anvl_thruster_body_left": 7000,
+          "dbr_armour_plating_front_right": 5000,
+          "dbr_mandible_right": 3000,
+          "dbr_armour_plating_front_left": 5000,
+          "dbr_mandible_left": 3000,
+          "dbr_armour_plating_mid_front_right": 4000,
+          "dbr_armour_plating_mid_front_left": 4000,
+          "dbr_armour_plating_mid_inner_right": 3000,
+          "dbr_armour_plating_mid_inner_left": 3000,
+          "dbr_armour_plating_rear_right": 5000,
+          "dbr_armour_plating_rear_left": 5000
+        }
+      },
+      "ThrustersHealthPoints": {
+        "Main": {
+          "thruster_main_right": 45000,
+          "thruster_main_left": 45000
+        },
+        "Retro": {
+          "thruster_retro_left": 14000,
+          "thruster_retro_right": 14000
+        },
+        "Vtol": {
+          "thruster_vtol_rear_left": 10000,
+          "thruster_vtol_front_left": 10000,
+          "thruster_vtol_front_right": 10000,
+          "thruster_vtol_rear_right": 10000
+        },
+        "Maneuvering": {
+          "thruster_mav_right_rear_top": 10000,
+          "thruster_mav_left_rear_top": 10000,
+          "thruster_mav_left_rear_side": 10000,
+          "thruster_mav_right_rear_side": 10000,
+          "thruster_mav_left_rear_bottom": 10000,
+          "thruster_mav_right_rear_bottom": 10000,
+          "thruster_mav_right_front_bottom": 10000,
+          "thruster_mav_left_front_bottom": 10000,
+          "thruster_mav_left_front_top": 10000,
+          "thruster_mav_left_front_side": 10000,
+          "thruster_mav_right_front_side": 10000,
+          "thruster_mav_right_front_top": 10000
+        }
+      },
+      "DoorsHealthPoints": {
+        "docking_door": 24000,
+        "docking_ring_inner": 45000,
+        "elevator_door_left": 30000,
+        "elevator_door_right": 30000,
+        "front_ramp": 105000,
+        "landing_pad_door_left": 45000,
+        "landing_pad_door_lower": 45000,
+        "landing_pad_door_right": 45000,
+        "rear_ramp": 105000,
+        "vehicle_bay_door": 45000
+      }
+    },
+    "FlightCharacteristics": {
+      "ScmSpeed": 115,
+      "MaxSpeed": 950,
+      "Pitch": 9,
+      "Yaw": 9,
+      "Roll": 16,
+      "IsVtolAssisted": false,
+      "ThrustCapacity": {
+        "Main": 104200000,
+        "Retro": 52200000,
+        "Vtol": 43400000,
+        "Maneuvering": 295400000
+      },
+      "AccelerationG": {
+        "IsValidated": false,
+        "Main": 2.56,
+        "Retro": 1.28,
+        "Strafe": 0,
+        "Up": 0,
+        "Down": 0
+      },
+      "MasterModes": {
+        "BaseSpoolTime": 1,
+        "QuantumDriveSpoolTime": 7.7,
+        "ScmMode": {
+          "BoostSpeedForward": 270,
+          "BoostSpeedBackward": 250
+        }
+      },
+      "Boost": {
+        "PreDelay": 0,
+        "RampUp": 2.3,
+        "RampDown": 0.2,
+        "AccelerationMultiplier": {
+          "PositiveAxis": {
+            "X": 1.35,
+            "Y": 1.5,
+            "Z": 1.3
+          },
+          "NegativeAxis": {
+            "X": 1.35,
+            "Y": 1.2,
+            "Z": 1.2
+          }
+        },
+        "AngularAccelerationMultiplier": {
+          "Pitch": 1.5,
+          "Yaw": 1.5,
+          "Roll": 2
+        },
+        "AngularVelocityMultiplier": {
+          "Pitch": 1.5,
+          "Yaw": 1.5,
+          "Roll": 2
+        }
+      },
+      "Capacitors": {
+        "ThrusterCapacitorSize": 20,
+        "CapacitorRegenPerSec": 0.75,
+        "CapacitorIdleCost": 1,
+        "CapacitorLinearCost": 0,
+        "CapacitorUsageModifier": 1,
+        "CapacitorRegenDelay": 1.3,
+        "RegenerationTime": 26.7
+      }
+    },
+    "FuelManagement": {
+      "FuelCapacity": 53200000,
+      "FuelIntakeRate": 0,
+      "QuantumFuelCapacity": 17300000,
+      "FuelBurnRatePer10KNewton": {
+        "Main": 0.25,
+        "Retro": 0.25,
+        "Vtol": 0.5,
+        "Maneuvering": 1.5
+      },
+      "FuelUsagePerSecond": {
+        "Main": 1302.5,
+        "Retro": 652.5,
+        "Vtol": 542.5,
+        "Maneuvering": 3692.5
+      },
+      "IntakeToMainFuelRatio": 0,
+      "TimeForIntakesToFillTank": "Infinity"
+    },
+    "Emissions": {
+      "Electromagnetic": {
+        "SCMIdle": 0,
+        "SCMActive": 0,
+        "NAV": 0
+      },
+      "Infrared": {
+        "Start": 0
+      },
+      "CrossSection": {
+        "Front": 20124,
+        "Side": 8900,
+        "Top": 47000
+      }
+    },
+    "ResourceNetwork": {
+      "ItemPools": {
+        "WeaponPoolSize": 4
+      },
+      "Modifiers": {
+        "PowerRatioMultiplier": 1,
+        "MaxAmmoLoadMultiplier": 4,
+        "MaxRegenPerSecMultiplier": 1.5
+      }
+    },
+    "BaseLoadout": {
+      "TotalShieldHP": 211200,
+      "PilotBurstDPS": 333,
+      "TurretsBurstDPS": 4637,
+      "TotalMissilesDmg": 25600
+    },
+    "Insurance": {
+      "StandardClaimTime": 45,
+      "ExpeditedClaimTime": 15,
+      "ExpeditedCost": 22500
+    }
+  },
+  {
     "Reference": "663b6047-5b06-489c-a906-bc91fb7d6e63",
     "ClassName": "ANVL_Lightning_F8C",
     "Name": "Anvil F8C Lightning",
@@ -11760,8 +12014,8 @@
   {
     "Reference": "9c26b25a-9285-4074-94d1-163db2aa8cbb",
     "ClassName": "ANVL_Spartan",
-    "Name": "Anvil Spartan",
-    "Description": "Built on Anvil’s robust Atlas Platform, the same chassis used for their devastating Ballista air defense system, the Spartan is a fully armored transport outfitted with eight jump seats. The Spartan’s rugged frame makes it perfect for all kinds of terrain, and its remote Gatling turret helps clear the area for easier deployment.",
+    "Name": "Anvil HM6 Spartan",
+    "Description": "Built on Anvil’s robust HM6 Platform, the same chassis used for their devastating Ballista air defense system, the Spartan is a fully armored transport outfitted with eight jump seats. The Spartan’s rugged frame makes it perfect for all kinds of terrain, and its remote Gatling turret helps clear the area for easier deployment.",
     "Career": "Combat",
     "Role": "Passenger",
     "Size": 4,
@@ -13187,7 +13441,7 @@
     },
     "Buffs": {
       "Salvage": {
-        "Buffer": 64,
+        "Buffer": 240,
         "SpeedMultiplier": 3.6,
         "RadiusMultiplier": 1.25,
         "ExtractionEfficiency": 0.71
@@ -23117,6 +23371,233 @@
     }
   },
   {
+    "Reference": "16099337-179f-473e-8bc9-545e38ef0a32",
+    "ClassName": "DRAK_Marauder",
+    "Name": "Drake Marauder",
+    "Description": "In a universe as treacherous as this one, pilots need a ship that flies faster and hits heavier - the Drake Marauder. Fitted with powerful main thrusters for quick hit-and-runs, and armed to the teeth with firepower, by the time your enemies spot you, it'll already be too late.",
+    "Career": "Combat",
+    "Role": "Medium Fighter",
+    "Size": 2,
+    "Cargo": {
+      "CargoGrid": 0,
+      "CargoContainers": 0,
+      "Storage": 0.65
+    },
+    "Crew": 1,
+    "WeaponCrew": 0,
+    "OperationsCrew": 0,
+    "Mass": 75649,
+    "ComponentsMass": 12785,
+    "Dimensions": {
+      "Length": 20,
+      "Width": 19,
+      "Height": 6
+    },
+    "IsSpaceship": true,
+    "Armor": {
+      "Durability": {
+        "Health": 4100,
+        "DamageMultipliers": {
+          "Physical": 0.81,
+          "Energy": 1.08,
+          "Distortion": 1,
+          "Thermal": 1,
+          "Biochemical": 1,
+          "Stun": 1
+        }
+      },
+      "DamageDeflection": {
+        "Physical": 22,
+        "Energy": 12,
+        "Distortion": 0
+      },
+      "DamageMultipliers": {
+        "Physical": 0.75,
+        "Energy": 0.6,
+        "Distortion": 1
+      },
+      "SignalMultipliers": {
+        "Electromagnetic": 1,
+        "Infrared": 1,
+        "CrossSection": 1
+      }
+    },
+    "Hull": {
+      "PenetrationDamageMultiplier": {
+        "Fuse": 0,
+        "Component": 0.4
+      },
+      "StructureHealthPoints": {
+        "VitalParts": {
+          "body": 2500
+        },
+        "Parts": {
+          "canopy": 200,
+          "flap_rear_right": 250,
+          "flap_front_right": 250,
+          "side_largeflap_right": 700,
+          "wing_right": 1000,
+          "flap_front_left": 250,
+          "flap_rear_left": 250,
+          "side_largeflap_left": 700,
+          "wing_left": 1000
+        }
+      },
+      "ThrustersHealthPoints": {
+        "Main": {
+          "thruster_main_aux_left": 2000,
+          "thruster_main_aux_right": 2000,
+          "thruster_main_left": 3000,
+          "thruster_main_right": 3000,
+          "thruster_main_wingright": 3000,
+          "thruster_main_wingleft": 3000
+        },
+        "Retro": {
+          "thruster_retro_left": 2000,
+          "thruster_retro_right": 2000,
+          "thruster_retro_wingright": 2000,
+          "thruster_retro_wingleft": 2000
+        },
+        "Maneuvering": {
+          "thruster_mav_BBL": 1850,
+          "thruster_mav_BBR": 1850,
+          "thruster_mav_BSL": 1850,
+          "thruster_mav_BSR": 1850,
+          "thruster_mav_BTL": 1850,
+          "thruster_mav_BTR": 1850,
+          "thruster_mav_FBL": 1850,
+          "thruster_mav_FBR": 1850,
+          "thruster_mav_FSL": 1850,
+          "thruster_mav_FSR": 1850,
+          "thruster_mav_FTL": 1850,
+          "thruster_mav_FTR": 1850,
+          "thruster_mav_MBR": 1850,
+          "thruster_mav_MSR": 1850,
+          "thruster_mav_MTR": 1850,
+          "thruster_mav_MTL": 1850,
+          "thruster_mav_MSL": 1850,
+          "thruster_mav_MBL": 1850
+        }
+      }
+    },
+    "FlightCharacteristics": {
+      "ScmSpeed": 223,
+      "MaxSpeed": 1220,
+      "Pitch": 52,
+      "Yaw": 40,
+      "Roll": 160,
+      "IsVtolAssisted": false,
+      "ThrustCapacity": {
+        "Main": 10784184,
+        "Retro": 3510548.8,
+        "Vtol": 0,
+        "Maneuvering": 22771656.6
+      },
+      "AccelerationG": {
+        "IsValidated": false,
+        "Main": 14.54,
+        "Retro": 4.73,
+        "Strafe": 0,
+        "Up": 0,
+        "Down": 0
+      },
+      "MasterModes": {
+        "BaseSpoolTime": 1,
+        "QuantumDriveSpoolTime": 4.9,
+        "ScmMode": {
+          "BoostSpeedForward": 490,
+          "BoostSpeedBackward": 250
+        }
+      },
+      "Boost": {
+        "PreDelay": 0,
+        "RampUp": 0.6,
+        "RampDown": 0.2,
+        "AccelerationMultiplier": {
+          "PositiveAxis": {
+            "X": 1.35,
+            "Y": 1.55,
+            "Z": 1.35
+          },
+          "NegativeAxis": {
+            "X": 1.35,
+            "Y": 1.4,
+            "Z": 1.35
+          }
+        },
+        "AngularAccelerationMultiplier": {
+          "Pitch": 1.2,
+          "Yaw": 1.2,
+          "Roll": 1.2
+        },
+        "AngularVelocityMultiplier": {
+          "Pitch": 1.2,
+          "Yaw": 1.2,
+          "Roll": 1.2
+        }
+      },
+      "Capacitors": {
+        "ThrusterCapacitorSize": 20,
+        "CapacitorRegenPerSec": 0.75,
+        "CapacitorIdleCost": 1,
+        "CapacitorLinearCost": 0,
+        "CapacitorUsageModifier": 1,
+        "CapacitorRegenDelay": 0.5,
+        "RegenerationTime": 26.7
+      }
+    },
+    "FuelManagement": {
+      "FuelCapacity": 3200000,
+      "FuelIntakeRate": 0,
+      "QuantumFuelCapacity": 900000,
+      "FuelBurnRatePer10KNewton": {
+        "Main": 2.976,
+        "Retro": 1.984,
+        "Vtol": 0,
+        "Maneuvering": 8.928
+      },
+      "FuelUsagePerSecond": {
+        "Main": 534.896,
+        "Retro": 174.123,
+        "Vtol": 0,
+        "Maneuvering": 1129.474
+      },
+      "IntakeToMainFuelRatio": 0,
+      "TimeForIntakesToFillTank": "Infinity"
+    },
+    "Emissions": {
+      "Electromagnetic": {
+        "SCMIdle": 0,
+        "SCMActive": 0,
+        "NAV": 0
+      },
+      "Infrared": {
+        "Start": 0
+      },
+      "CrossSection": {
+        "Front": 2640,
+        "Side": 9345,
+        "Top": 8550
+      }
+    },
+    "ResourceNetwork": {
+      "ItemPools": {
+        "WeaponPoolSize": 4
+      }
+    },
+    "BaseLoadout": {
+      "TotalShieldHP": 6000,
+      "PilotBurstDPS": 3819,
+      "TurretsBurstDPS": 0,
+      "TotalMissilesDmg": 3000
+    },
+    "Insurance": {
+      "StandardClaimTime": 6.075,
+      "ExpeditedClaimTime": 2.025,
+      "ExpeditedCost": 3040
+    }
+  },
+  {
     "Reference": "fb484074-f33f-4977-a052-2937e8508acc",
     "ClassName": "DRAK_Mule",
     "Name": "Drake Mule",
@@ -23693,7 +24174,7 @@
     },
     "Buffs": {
       "Salvage": {
-        "Buffer": 13,
+        "Buffer": 16,
         "SpeedMultiplier": 4.8,
         "RadiusMultiplier": 1.05,
         "ExtractionEfficiency": 0.86
@@ -24741,6 +25222,283 @@
     },
     "Buy": {
       "Astro Armada, Area 18": 3260250
+    }
+  },
+  {
+    "Reference": "e25212d6-2078-4a91-8f5a-5863e9a8d583",
+    "ClassName": "GAMA_Hyun",
+    "Name": "Gatac Hyun",
+    "Description": "A proper ship shouldn’t be about limits, but about meeting the new possibilities that arise each day. From the renowned Xi’an manufacturer House Gatac comes the Hyun, an industrial vessel whose specialization is adaptability; coming standard with equipment for both mining and salvaging.",
+    "Career": "Generalist",
+    "Role": "Generalist",
+    "Size": 5,
+    "Cargo": {
+      "CargoGrid": 32,
+      "CargoContainers": 0,
+      "OrePod": 32,
+      "Storage": 0
+    },
+    "Crew": 1,
+    "WeaponCrew": 0,
+    "OperationsCrew": 0,
+    "Mass": 743959,
+    "ComponentsMass": 8439.2,
+    "Dimensions": {
+      "Length": 36.8,
+      "Width": 22.6,
+      "Height": 31.9
+    },
+    "IsSpaceship": true,
+    "Armor": {
+      "Durability": {
+        "Health": 8500,
+        "DamageMultipliers": {
+          "Physical": 0.72,
+          "Energy": 1.14,
+          "Distortion": 1,
+          "Thermal": 1,
+          "Biochemical": 1,
+          "Stun": 1
+        }
+      },
+      "DamageDeflection": {
+        "Physical": 41,
+        "Energy": 36,
+        "Distortion": 0
+      },
+      "DamageMultipliers": {
+        "Physical": 0.75,
+        "Energy": 0.6,
+        "Distortion": 1
+      },
+      "SignalMultipliers": {
+        "Electromagnetic": 1,
+        "Infrared": 1,
+        "CrossSection": 1
+      }
+    },
+    "Hull": {
+      "PenetrationDamageMultiplier": {
+        "Fuse": 0.7,
+        "Component": 1
+      },
+      "StructureHealthPoints": {
+        "VitalParts": {
+          "body": 25000
+        },
+        "Parts": {
+          "geo_hinge_guard_right": 250,
+          "geo_outer_guard_rotate": 400,
+          "geo_hinge_lower_mount": 1000,
+          "geo_lower_shell": 1000,
+          "geo_weapon_mount_holster_right": 1,
+          "dbr_bot_plate_left_01": 250,
+          "dbr_bot_plate_left_02": 500,
+          "dbr_bot_plate_left_03": 500,
+          "dbr_bot_plate_right_01": 500,
+          "dbr_bot_plate_right_02": 500,
+          "geo_cargo_bed003": 50,
+          "geo_shutter_06": 50,
+          "geo_shutter_05": 50,
+          "geo_shutter_04": 50,
+          "geo_shutter_03": 50,
+          "geo_shutter_02": 50,
+          "geo_shutter_01": 50,
+          "geo_hinge_guard_left": 250,
+          "geo_thruster_body_right": 17500,
+          "geo_thruster_arm_right": 1,
+          "geo_arm_flap_01_body_right": 250,
+          "geo_arm_flap_02_body_right": 250,
+          "geo_thruster_body_left": 17500,
+          "geo_thruster_arm_left": 1,
+          "geo_arm_flap_02_body_left": 250,
+          "geo_arm_flap_01_body_left": 250,
+          "geo_weapon_mount_holster_left": 1,
+          "dbr_top_plate_left_01": 500,
+          "dbr_top_plate_left_02": 500,
+          "dbr_top_plate_left_03": 500,
+          "dbr_top_plate_right_01": 250,
+          "dbr_top_plate_right_02": 500,
+          "dbr_top_plate_right_03": 500,
+          "geo_lg_upper_plate": 400,
+          "geo_cap_main_left": 50,
+          "geo_temp_cap_left": 500,
+          "geo_foot_cap_bottom_left": 250,
+          "geo_arm_connector_left": 1,
+          "geo_arm_base_02_left": 1,
+          "geo_arm_base_outer_left": 1,
+          "geo_lg_cap_left": 1,
+          "geo_leg_guard_left": 1,
+          "geo_flap_right": 250,
+          "geo_flap_left": 250,
+          "geo_cap_main_right": 50,
+          "geo_temp_cap_right": 500,
+          "geo_foot_cap_bottom_right": 250,
+          "geo_arm_connector_right": 1,
+          "geo_arm_base_02_right": 1,
+          "geo_arm_base_outer_right": 1,
+          "geo_lg_cap_right": 1,
+          "geo_leg_guard_right": 1
+        }
+      },
+      "ThrustersHealthPoints": {
+        "Main": {
+          "thruster_bottom_left": 12000,
+          "thruster_bottom_right": 12000,
+          "thruster_main_right": 12000,
+          "thruster_main_left": 12000,
+          "thruster_top": 12000
+        },
+        "Retro": {
+          "thruster_retro_right": 12000,
+          "thruster_retro_left": 12000
+        },
+        "Maneuvering": {
+          "rear_top_right_thruster_mav": 10000,
+          "rear_top_left_thruster_mav": 10000,
+          "rear_top_left_mid_thruster_mav": 10000,
+          "rear_top_right_mid_thruster_mav": 10000,
+          "front_top_right_thruster_mav": 10000,
+          "front_top_right_mid_thruster_mav": 10000,
+          "front_top_left_thruster_mav": 10000,
+          "front_top_left_mid_thruster_mav": 10000,
+          "rear_bottom_right_thruster_mav": 10000,
+          "rear_bottom_right_mid_thruster_mav": 10000,
+          "rear_bottom_left_thruster_mav": 10000,
+          "rear_bottom_left_mid_thruster_mav": 10000,
+          "front_bottom_right_thruster_mav": 10000,
+          "front_bottom_right_mid_thruster_mav": 10000,
+          "front_bottom_left_thruster_mav": 10000,
+          "front_bottom_left_mid_thruster_mav": 10000
+        }
+      },
+      "DoorsHealthPoints": {
+        "airlock_ramp": 7500
+      }
+    },
+    "FlightCharacteristics": {
+      "ScmSpeed": 160,
+      "MaxSpeed": 965,
+      "Pitch": 27,
+      "Yaw": 27,
+      "Roll": 65,
+      "IsVtolAssisted": false,
+      "ThrustCapacity": {
+        "Main": 35150000,
+        "Retro": 22200000,
+        "Vtol": 0,
+        "Maneuvering": 112560000
+      },
+      "AccelerationG": {
+        "IsValidated": false,
+        "Main": 4.82,
+        "Retro": 3.04,
+        "Strafe": 0,
+        "Up": 0,
+        "Down": 0
+      },
+      "MasterModes": {
+        "BaseSpoolTime": 1,
+        "QuantumDriveSpoolTime": 8,
+        "ScmMode": {
+          "BoostSpeedForward": 340,
+          "BoostSpeedBackward": 170
+        }
+      },
+      "Boost": {
+        "PreDelay": 0,
+        "RampUp": 2.1,
+        "RampDown": 0.7,
+        "AccelerationMultiplier": {
+          "PositiveAxis": {
+            "X": 1.3,
+            "Y": 1.41,
+            "Z": 1.4
+          },
+          "NegativeAxis": {
+            "X": 1.3,
+            "Y": 1.39,
+            "Z": 1.3
+          }
+        },
+        "AngularAccelerationMultiplier": {
+          "Pitch": 1.2,
+          "Yaw": 1.2,
+          "Roll": 1.2
+        },
+        "AngularVelocityMultiplier": {
+          "Pitch": 1.2,
+          "Yaw": 1.2,
+          "Roll": 1.2
+        }
+      },
+      "Capacitors": {
+        "ThrusterCapacitorSize": 20,
+        "CapacitorRegenPerSec": 0.75,
+        "CapacitorIdleCost": 1,
+        "CapacitorLinearCost": 0,
+        "CapacitorUsageModifier": 1,
+        "CapacitorRegenDelay": 1.1,
+        "RegenerationTime": 26.7
+      }
+    },
+    "FuelManagement": {
+      "FuelCapacity": 10700000,
+      "FuelIntakeRate": 25,
+      "QuantumFuelCapacity": 5900000,
+      "FuelBurnRatePer10KNewton": {
+        "Main": 0.625,
+        "Retro": 0.25,
+        "Vtol": 0,
+        "Maneuvering": 2
+      },
+      "FuelUsagePerSecond": {
+        "Main": 439.375,
+        "Retro": 277.5,
+        "Vtol": 0,
+        "Maneuvering": 1407
+      },
+      "IntakeToMainFuelRatio": 5.69,
+      "TimeForIntakesToFillTank": 428000
+    },
+    "Emissions": {
+      "Electromagnetic": {
+        "SCMIdle": 0,
+        "SCMActive": 0,
+        "NAV": 0
+      },
+      "Infrared": {
+        "Start": 0
+      },
+      "CrossSection": {
+        "Front": 12635,
+        "Side": 27688,
+        "Top": 25617
+      }
+    },
+    "ResourceNetwork": {
+      "ItemPools": {
+        "WeaponPoolSize": 4
+      }
+    },
+    "BaseLoadout": {
+      "TotalShieldHP": 14400,
+      "PilotBurstDPS": 2050,
+      "TurretsBurstDPS": 0,
+      "TotalMissilesDmg": 13600
+    },
+    "Buffs": {
+      "Salvage": {
+        "Buffer": 40,
+        "SpeedMultiplier": 14.4,
+        "RadiusMultiplier": 1.88,
+        "ExtractionEfficiency": 0.6
+      }
+    },
+    "Insurance": {
+      "StandardClaimTime": 33.33,
+      "ExpeditedClaimTime": 3.33,
+      "ExpeditedCost": 333
     }
   },
   {
@@ -26321,22 +27079,29 @@
     "IsVehicle": true,
     "Armor": {
       "Durability": {
-        "Health": 0,
-        "DamageMultipliers": {}
+        "Health": 1170,
+        "DamageMultipliers": {
+          "Physical": 0.77,
+          "Energy": 1.22,
+          "Distortion": 1,
+          "Thermal": 1,
+          "Biochemical": 1,
+          "Stun": 1
+        }
       },
       "DamageDeflection": {
-        "Physical": 0,
-        "Energy": 0,
+        "Physical": 5,
+        "Energy": 4,
         "Distortion": 0
       },
       "DamageMultipliers": {
-        "Physical": 0.62,
-        "Energy": 1,
+        "Physical": 0.372,
+        "Energy": 0.4,
         "Distortion": 1
       },
       "SignalMultipliers": {
-        "Electromagnetic": 1,
-        "Infrared": 1,
+        "Electromagnetic": 0.4,
+        "Infrared": 0.4,
         "CrossSection": 1
       }
     },
@@ -28329,7 +29094,7 @@
     },
     "Buffs": {
       "Salvage": {
-        "Buffer": 13,
+        "Buffer": 14,
         "SpeedMultiplier": 9.6,
         "RadiusMultiplier": 0.84,
         "ExtractionEfficiency": 0.86
@@ -30087,7 +30852,7 @@
         "Strafe": 4.3,
         "Up": 4.3,
         "Down": 3.8,
-        "CheckDate": "2026-06-27"
+        "CheckDate": "2027-06-27"
       },
       "MasterModes": {
         "BaseSpoolTime": 1,
@@ -33095,7 +33860,7 @@
     "WeaponCrew": 2,
     "OperationsCrew": 0,
     "Mass": 498070.5,
-    "ComponentsMass": 338169,
+    "ComponentsMass": 337799,
     "Dimensions": {
       "Length": 83,
       "Width": 52,
@@ -33352,7 +34117,7 @@
     "WeaponCrew": 6,
     "OperationsCrew": 0,
     "Mass": 738070.5,
-    "ComponentsMass": 186305,
+    "ComponentsMass": 185935,
     "Dimensions": {
       "Length": 83,
       "Width": 52,
@@ -41991,7 +42756,7 @@
     "IsSpaceship": true,
     "Armor": {
       "Durability": {
-        "Health": 25740,
+        "Health": 30740,
         "DamageMultipliers": {
           "Physical": 0.81,
           "Energy": 1.21,
@@ -42002,8 +42767,8 @@
         }
       },
       "DamageDeflection": {
-        "Physical": 531,
-        "Energy": 380,
+        "Physical": 390,
+        "Energy": 330,
         "Distortion": 0
       },
       "DamageMultipliers": {
@@ -42168,20 +42933,20 @@
       }
     },
     "FuelManagement": {
-      "FuelCapacity": 46800000,
+      "FuelCapacity": 32000000,
       "FuelIntakeRate": 0,
       "QuantumFuelCapacity": 8600000,
       "FuelBurnRatePer10KNewton": {
-        "Main": 5,
-        "Retro": 5,
-        "Vtol": 5,
-        "Maneuvering": 15
+        "Main": 1.092,
+        "Retro": 1.092,
+        "Vtol": 1.092,
+        "Maneuvering": 3.276
       },
       "FuelUsagePerSecond": {
-        "Main": 9874.935,
-        "Retro": 3962.657,
-        "Vtol": 999.141,
-        "Maneuvering": 19447.338
+        "Main": 2156.686,
+        "Retro": 865.444,
+        "Vtol": 218.212,
+        "Maneuvering": 4247.298
       },
       "IntakeToMainFuelRatio": 0,
       "TimeForIntakesToFillTank": "Infinity"
@@ -42804,6 +43569,261 @@
       "StandardClaimTime": 17.1,
       "ExpeditedClaimTime": 5.7,
       "ExpeditedCost": 9531
+    }
+  },
+  {
+    "Reference": "01051d26-084e-4b4f-9566-ebd2251db0aa",
+    "ClassName": "RSI_Galaxy",
+    "Name": "RSI Galaxy",
+    "Description": "Featuring a fully modular design and an onboard hangar capable of deploying small ships, the cutting-edge Galaxy has versatility built into its DNA with a highly configurable main cabin that can be outfitted with comprehensive facilities to support cargo, medical, or refining operations.",
+    "Career": "Multi-Role",
+    "Role": "Modular",
+    "Size": 5,
+    "Cargo": {
+      "CargoGrid": 64,
+      "CargoContainers": 0,
+      "Storage": 0
+    },
+    "Crew": 6,
+    "WeaponCrew": 3,
+    "OperationsCrew": 0,
+    "Mass": 5435000,
+    "ComponentsMass": 133955,
+    "Dimensions": {
+      "Length": 110,
+      "Width": 60,
+      "Height": 25
+    },
+    "IsSpaceship": true,
+    "Armor": {
+      "Durability": {
+        "Health": 33200,
+        "DamageMultipliers": {
+          "Physical": 0.86,
+          "Energy": 1.35,
+          "Distortion": 1,
+          "Thermal": 1,
+          "Biochemical": 1,
+          "Stun": 1
+        }
+      },
+      "DamageDeflection": {
+        "Physical": 430,
+        "Energy": 380,
+        "Distortion": 0
+      },
+      "DamageMultipliers": {
+        "Physical": 0.7,
+        "Energy": 0.5,
+        "Distortion": 1
+      },
+      "SignalMultipliers": {
+        "Electromagnetic": 1,
+        "Infrared": 1,
+        "CrossSection": 1
+      }
+    },
+    "Hull": {
+      "PenetrationDamageMultiplier": {
+        "Fuse": 0.7,
+        "Component": 0.8
+      },
+      "StructureHealthPoints": {
+        "VitalParts": {
+          "geo_body": 80000
+        },
+        "Parts": {
+          "dbr_body_wing_turret_left": 4000,
+          "geo_rear": 7000,
+          "dbr_rear_thruster_housing_top_left": 3000,
+          "dbr_rear_underside_fin_left": 600,
+          "dbr_rear_wing_top_right": 2000,
+          "dbr_rear_wing_bot_right": 2000,
+          "dbr_rear_wing_top_left": 2000,
+          "dbr_rear_wing_bot_left": 2000,
+          "dbr_rear_thruster_housing_bot_left": 3000,
+          "dbr_rear_thruster_housing_top_right": 3000,
+          "dbr_rear_thruster_housing_bot_right": 3000,
+          "dbr_rear_underside_fin_right": 600,
+          "geo_nose": 7000,
+          "dbr_nose_escpod_break": 500,
+          "geo_underside_fin_left": 1000,
+          "geo_underside_fin_right": 1000,
+          "dbr_body_wing_turret_right": 4000,
+          "dbr_body_wing_top_left": 2000,
+          "dbr_body_wing_top_right": 2000,
+          "dbr_body_topside_wing": 3000,
+          "dbr_body_top_structure": 7000,
+          "dbr_body_underside_struc_left": 2500,
+          "dbr_body_underside_struc_right": 2500,
+          "dbr_body_wing_bot_left": 2000,
+          "dbr_body_wing_bot_right": 2000
+        }
+      },
+      "ThrustersHealthPoints": {
+        "Main": {
+          "thruster_main_top_left": 30000,
+          "thruster_main_top_right": 30000,
+          "thruster_main_bot_left": 30000,
+          "thruster_main_bot_right": 30000
+        },
+        "Retro": {
+          "thruster_retro_left": 5000,
+          "thruster_retro_right": 5000
+        },
+        "Vtol": {
+          "thruster_vtol_mid_right": 5000,
+          "thruster_vtol_mid_left": 5000,
+          "thruster_vtol_rear_right": 5000,
+          "thruster_vtol_rear_left": 5000,
+          "thruster_vtol_front_right": 5000,
+          "thruster_vtol_front_left": 5000
+        },
+        "Maneuvering": {
+          "thruster_mav_top_mid_left": 5000,
+          "thruster_mav_bot_mid_left": 5000,
+          "thruster_mav_side_rear_right": 5000,
+          "thruster_mav_side_rear_left": 5000,
+          "thruster_mav_top_rear_left": 5000,
+          "thruster_mav_top_rear_right": 5000,
+          "thruster_mav_bot_rear_right": 5000,
+          "thruster_mav_bot_rear_left": 5000,
+          "thruster_mav_top_front_left": 5000,
+          "thruster_mav_top_front_right": 5000,
+          "thruster_mav_bot_front_left": 5000,
+          "thruster_mav_bot_front_right": 5000,
+          "thruster_mav_side_front_left": 5000,
+          "thruster_mav_side_front_right": 5000,
+          "thruster_mav_top_mid_right": 5000,
+          "thruster_mav_bot_mid_right": 5000
+        }
+      },
+      "DoorsHealthPoints": {
+        "docking_collar": 24000,
+        "elevator_door": 24000,
+        "hangar_door": 24000
+      }
+    },
+    "FlightCharacteristics": {
+      "ScmSpeed": 145,
+      "MaxSpeed": 950,
+      "Pitch": 14,
+      "Yaw": 14,
+      "Roll": 23,
+      "IsVtolAssisted": false,
+      "ThrustCapacity": {
+        "Main": 218656480,
+        "Retro": 95731560,
+        "Vtol": 35951760,
+        "Maneuvering": 548988400
+      },
+      "AccelerationG": {
+        "IsValidated": false,
+        "Main": 4.1,
+        "Retro": 1.8,
+        "Strafe": 0,
+        "Up": 0,
+        "Down": 0
+      },
+      "MasterModes": {
+        "BaseSpoolTime": 1,
+        "QuantumDriveSpoolTime": 8.1,
+        "ScmMode": {
+          "BoostSpeedForward": 315,
+          "BoostSpeedBackward": 160
+        }
+      },
+      "Boost": {
+        "PreDelay": 0,
+        "RampUp": 2,
+        "RampDown": 0.2,
+        "AccelerationMultiplier": {
+          "PositiveAxis": {
+            "X": 1.35,
+            "Y": 1.5,
+            "Z": 1.3
+          },
+          "NegativeAxis": {
+            "X": 1.35,
+            "Y": 1.2,
+            "Z": 1.2
+          }
+        },
+        "AngularAccelerationMultiplier": {
+          "Pitch": 1.5,
+          "Yaw": 1.5,
+          "Roll": 2
+        },
+        "AngularVelocityMultiplier": {
+          "Pitch": 1.5,
+          "Yaw": 1.5,
+          "Roll": 2
+        }
+      },
+      "Capacitors": {
+        "ThrusterCapacitorSize": 20,
+        "CapacitorRegenPerSec": 0.75,
+        "CapacitorIdleCost": 1,
+        "CapacitorLinearCost": 0,
+        "CapacitorUsageModifier": 1,
+        "CapacitorRegenDelay": 1.1,
+        "RegenerationTime": 26.7
+      }
+    },
+    "FuelManagement": {
+      "FuelCapacity": 56400000,
+      "FuelIntakeRate": 0,
+      "QuantumFuelCapacity": 20900000,
+      "FuelBurnRatePer10KNewton": {
+        "Main": 0.8,
+        "Retro": 0.4,
+        "Vtol": 1.2,
+        "Maneuvering": 3.2
+      },
+      "FuelUsagePerSecond": {
+        "Main": 4373.13,
+        "Retro": 1914.631,
+        "Vtol": 719.035,
+        "Maneuvering": 10979.768
+      },
+      "IntakeToMainFuelRatio": 0,
+      "TimeForIntakesToFillTank": "Infinity"
+    },
+    "Emissions": {
+      "Electromagnetic": {
+        "SCMIdle": 0,
+        "SCMActive": 0,
+        "NAV": 0
+      },
+      "Infrared": {
+        "Start": 0
+      },
+      "CrossSection": {
+        "Front": 11567,
+        "Side": 10728,
+        "Top": 40200
+      }
+    },
+    "ResourceNetwork": {
+      "ItemPools": {
+        "WeaponPoolSize": 4
+      },
+      "Modifiers": {
+        "PowerRatioMultiplier": 1,
+        "MaxAmmoLoadMultiplier": 2.1,
+        "MaxRegenPerSecMultiplier": 1
+      }
+    },
+    "BaseLoadout": {
+      "TotalShieldHP": 200000,
+      "PilotBurstDPS": 0,
+      "TurretsBurstDPS": 7364,
+      "TotalMissilesDmg": 54400
+    },
+    "Insurance": {
+      "StandardClaimTime": 35,
+      "ExpeditedClaimTime": 10,
+      "ExpeditedCost": 25000
     }
   },
   {
@@ -43715,7 +44735,7 @@
     "WeaponCrew": 5,
     "OperationsCrew": 0,
     "Mass": 4037000,
-    "ComponentsMass": 135171,
+    "ComponentsMass": 135021,
     "Dimensions": {
       "Length": 100,
       "Width": 56,
@@ -44055,8 +45075,8 @@
         }
       },
       "DamageDeflection": {
-        "Physical": 495,
-        "Energy": 418,
+        "Physical": 525,
+        "Energy": 460,
         "Distortion": 0
       },
       "DamageMultipliers": {
@@ -44566,7 +45586,7 @@
     },
     "Buffs": {
       "Salvage": {
-        "Buffer": 6,
+        "Buffer": 8,
         "SpeedMultiplier": 10,
         "RadiusMultiplier": 0.8,
         "ExtractionEfficiency": 0.85
@@ -45298,7 +46318,7 @@
     "Reference": "ebf015be-7bf9-44e9-ad9c-b5c65f00c530",
     "ClassName": "RSI_Ursa_Medivac",
     "Name": "RSI Ursa Medivac",
-    "Description": "Even in the most remote of planetside destinations, there are people who could use a helping hand. Designed by RSI to cross even the most rugged terrain, the Ursa Medivac features a Tier 3 Medical Bed ideal for offering aid wherever its needed most.",
+    "Description": "Even in the most remote of planetside destinations, there are people who could use a helping hand. Designed by RSI to cross even the most rugged terrain, the Ursa Medivac features a Tier 3 Medical Bed ideal for offering aid wherever it's needed most.",
     "Career": "Support",
     "Role": "Medical",
     "Size": 3,
