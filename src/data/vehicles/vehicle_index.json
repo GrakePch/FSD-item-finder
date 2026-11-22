@@ -1871,7 +1871,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": 575
+      "Buy": 600
     },
     "PU": {
       "Patch": "4.10.3",
@@ -2795,8 +2795,8 @@
     }
   },
   {
-    "ClassName": "CNOU_Pionneer",
-    "Name": "C.O. Pionneer",
+    "ClassName": "CNOU_Pioneer",
+    "Name": "C.O. Pioneer",
     "Manufacturer": "Consolidated Outland",
     "Career": "Industrial",
     "Role": "Heavy Construction",
@@ -3985,7 +3985,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": null
+      "Buy": 150
     },
     "PU": {
       "Patch": "4.10.3",
@@ -5475,7 +5475,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": 155
+      "Buy": 175
     },
     "PU": {
       "Patch": "3.0.0",

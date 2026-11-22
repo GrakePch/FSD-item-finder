@@ -11498,8 +11498,9 @@
     },
     "BaseLoadout": {
       "TotalShieldHP": 211200,
-      "PilotBurstDPS": 333,
+      "PilotBurstDPS": 0,
       "TurretsBurstDPS": 4637,
+      "PDCBurstDPS": 333,
       "TotalMissilesDmg": 25600
     },
     "Insurance": {
@@ -23389,9 +23390,9 @@
     "Mass": 75649,
     "ComponentsMass": 12785,
     "Dimensions": {
-      "Length": 20,
-      "Width": 19,
-      "Height": 6
+      "Length": 20.5,
+      "Width": 18.5,
+      "Height": 6.1
     },
     "IsSpaceship": true,
     "Armor": {

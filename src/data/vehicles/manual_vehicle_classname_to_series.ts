@@ -83,7 +83,7 @@ const vehicleClassNameToSeries: Record<string, string> = {
   CNOU_Mustang_Gamma: "CNOU_Mustang",
   CNOU_Mustang_Omega: "CNOU_Mustang",
   CNOU_Nomad: "",
-  CNOU_Pionneer: "",
+  CNOU_Pioneer: "",
   CRUS_Genesis_Starliner: "",
   CRUS_Intrepid: "",
   CRUS_Spirit_A1: "CRUS_Spirit",
