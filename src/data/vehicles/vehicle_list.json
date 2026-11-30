@@ -25245,9 +25245,9 @@
     "Mass": 743959,
     "ComponentsMass": 8439.2,
     "Dimensions": {
-      "Length": 36.8,
-      "Width": 22.6,
-      "Height": 31.9
+      "Length": 22.3,
+      "Width": 34.3,
+      "Height": 25.4
     },
     "IsSpaceship": true,
     "Armor": {
@@ -25500,6 +25500,11 @@
       "StandardClaimTime": 33.33,
       "ExpeditedClaimTime": 3.33,
       "ExpeditedCost": 333
+    },
+    "Dimensions2": {
+      "Length": 22.6,
+      "Width": 36.8,
+      "Height": 31.9
     }
   },
   {

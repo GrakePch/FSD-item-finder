@@ -4320,7 +4320,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "Buy": null
+      "Buy": 220
     },
     "PU": {
       "Patch": "4.10.3",
