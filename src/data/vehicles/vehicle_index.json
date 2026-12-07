@@ -1502,9 +1502,9 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "IsShipOfTheMonth": false,
-      "ShipOfTheMonth": "July 2026",
-      "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+      "IsShipOfTheMonth": true,
+      "ShipOfTheMonth": "December 2026",
+      "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
       "Buy": 240
     },
     "PU": {
@@ -1707,9 +1707,9 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "IsShipOfTheMonth": false,
-      "ShipOfTheMonth": "July 2026",
-      "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+      "IsShipOfTheMonth": true,
+      "ShipOfTheMonth": "December 2026",
+      "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
       "Buy": 175
     },
     "PU": {
@@ -2112,7 +2112,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "IsShipOfTheMonth": true,
+      "IsShipOfTheMonth": false,
       "ShipOfTheMonth": "November 2026",
       "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
       "Buy": 175
@@ -4353,7 +4353,7 @@
       "Url": null,
       "IsPromotionOnly": false,
       "IsLimitedSale": false,
-      "IsShipOfTheMonth": true,
+      "IsShipOfTheMonth": false,
       "ShipOfTheMonth": "November 2026",
       "ShipOfTheMonthUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
       "Buy": 400
