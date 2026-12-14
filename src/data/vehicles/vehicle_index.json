@@ -1022,6 +1022,41 @@
     }
   },
   {
+    "ClassName": "ANVL_Auxilia",
+    "Name": "Anvil Auxilia",
+    "Manufacturer": "Anvil Aerospace",
+    "Career": "Combat",
+    "Role": "Generalist",
+    "Size": 4,
+    "Cargo": 2,
+    "Type": "Vehicle",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "NextPatch",
+      "Patch": "5.0.0",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": null,
+      "Date": null,
+      "HasPerf": true,
+      "IsPTUOnly": true,
+      "IsPTUBuyOnly": false,
+      "Buy": null
+    }
+  },
+  {
     "ClassName": "ANVL_Ballista",
     "Name": "Anvil Ballista",
     "Manufacturer": "Anvil Aerospace",
@@ -4540,6 +4575,41 @@
       "Date": "2025-11-19",
       "HasPerf": true,
       "IsPTUOnly": false,
+      "Buy": null
+    }
+  },
+  {
+    "ClassName": "GRIN_MFC",
+    "Name": "Greycat MFC",
+    "Manufacturer": "Greycat Industrial",
+    "Career": "Industrial",
+    "Role": "Fabrication",
+    "Size": 1,
+    "Cargo": 2,
+    "Type": "Vehicle",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "NextPatch",
+      "Patch": "5.0.0",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": null,
+      "Date": null,
+      "HasPerf": true,
+      "IsPTUOnly": true,
+      "IsPTUBuyOnly": false,
       "Buy": null
     }
   },
