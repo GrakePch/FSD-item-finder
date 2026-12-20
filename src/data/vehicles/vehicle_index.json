@@ -5555,6 +5555,76 @@
     }
   },
   {
+    "ClassName": "MISC_Raptor",
+    "Name": "MISC RAPTOR",
+    "Manufacturer": "Musashi Industrial and Starflight Concern",
+    "Career": "Ground",
+    "Role": "Cleaning",
+    "Size": 1,
+    "Cargo": 0,
+    "Type": "Vehicle",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "NextPatch",
+      "Patch": "5.0.0",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": "5.0.0",
+      "Date": null,
+      "HasPerf": true,
+      "IsPTUOnly": true,
+      "IsPTUBuyOnly": false,
+      "Buy": null
+    }
+  },
+  {
+    "ClassName": "MISC_Raptor_Cargo",
+    "Name": "MISC PELICAN",
+    "Manufacturer": "Musashi Industrial and Starflight Concern",
+    "Career": "Ground",
+    "Role": "Light Freight",
+    "Size": 1,
+    "Cargo": 2,
+    "Type": "Vehicle",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "NextPatch",
+      "Patch": "5.0.0",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": null
+    },
+    "PU": {
+      "Patch": "5.0.0",
+      "Date": null,
+      "HasPerf": true,
+      "IsPTUOnly": true,
+      "IsPTUBuyOnly": false,
+      "Buy": null
+    }
+  },
+  {
     "ClassName": "MISC_Razor",
     "Name": "Mirai Razor",
     "Manufacturer": "Mirai",
@@ -6662,6 +6732,41 @@
       "HasPerf": true,
       "IsPTUOnly": false,
       "Buy": 1499400
+    }
+  },
+  {
+    "ClassName": "ORIG_m60",
+    "Name": "Origin M60",
+    "Manufacturer": "Origin Jumpworks",
+    "Career": "Combat",
+    "Role": "Interceptor",
+    "Size": 1,
+    "Cargo": 0,
+    "Type": "Ship",
+    "CommLink": {
+      "HasCommLink": false,
+      "Date": null,
+      "Url": null
+    },
+    "ProgressTracker": {
+      "Status": "NextPatch",
+      "Patch": "5.0.0",
+      "IsOnPT": false,
+      "ID": null
+    },
+    "Store": {
+      "Url": null,
+      "IsPromotionOnly": false,
+      "IsLimitedSale": false,
+      "Buy": 110
+    },
+    "PU": {
+      "Patch": "5.0.0",
+      "Date": null,
+      "HasPerf": true,
+      "IsPTUOnly": true,
+      "IsPTUBuyOnly": false,
+      "Buy": null
     }
   },
   {
