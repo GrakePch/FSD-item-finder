@@ -1333,5 +1333,7 @@
   "Locker Room": "area_name_lockerroom",
   "QV Logistics Station": "area_name_QVlogistics",
   "Registration": "area_name_registration",
-  "Showers": "area_name_showers"
+  "Showers": "area_name_showers",
+  "Guild Hall": "area_name_GuildHall",
+  "Survey Tower": "area_name_SurveyTower"
 }
