@@ -158,7 +158,7 @@
             "v-30"
         ],
         "en": "Anvil HM6 Ballista",
-        "zh_Hans": "铁砧 弩炮"
+        "zh_Hans": "铁砧 HM6 弩炮"
     },
     "vehicle_NameANVL_C8_Pisces": {
         "uex_ids": [
@@ -193,7 +193,7 @@
             "v-44"
         ],
         "en": "Anvil HM6 Centurion",
-        "zh_Hans": "铁砧 百夫长"
+        "zh_Hans": "铁砧 HM6 百夫长"
     },
     "vehicle_NameANVL_Gladiator": {
         "uex_ids": [
@@ -249,7 +249,7 @@
             "v-177"
         ],
         "en": "Anvil HM6 Spartan",
-        "zh_Hans": "铁砧 斯巴达"
+        "zh_Hans": "铁砧 HM6 斯巴达"
     },
     "vehicle_NameANVL_Terrapin": {
         "uex_ids": [
@@ -313,20 +313,6 @@
         ],
         "en": "Argo MPUV Cargo",
         "zh_Hans": "南船座 MPUV 货运"
-    },
-    "vehicle_NameARGO_MPUV_Tractor": {
-        "uex_ids": [
-            "v-227"
-        ],
-        "en": "Argo MPUV Tractor",
-        "zh_Hans": "南船座 MPUV 牵引"
-    },
-    "vehicle_NameARGO_MPUV_Transport": {
-        "uex_ids": [
-            "v-126"
-        ],
-        "en": "Argo MPUV Personnel",
-        "zh_Hans": "南船座 MPUV 载人"
     },
     "vehicle_NameARGO_RAFT": {
         "uex_ids": [
