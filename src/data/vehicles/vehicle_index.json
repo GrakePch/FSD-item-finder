@@ -1036,7 +1036,7 @@
       "Url": null
     },
     "ProgressTracker": {
-      "Status": "NextPatch",
+      "Status": "Released",
       "Patch": "5.0.0",
       "IsOnPT": false,
       "ID": null
@@ -1048,10 +1048,10 @@
       "Buy": null
     },
     "PU": {
-      "Patch": null,
-      "Date": null,
+      "Patch": "5.0.0",
+      "Date": "2026-12-19",
       "HasPerf": true,
-      "IsPTUOnly": true,
+      "IsPTUOnly": false,
       "IsPTUBuyOnly": false,
       "Buy": null
     }
@@ -4593,7 +4593,7 @@
       "Url": null
     },
     "ProgressTracker": {
-      "Status": "NextPatch",
+      "Status": "Released",
       "Patch": "5.0.0",
       "IsOnPT": false,
       "ID": null
@@ -4605,10 +4605,10 @@
       "Buy": null
     },
     "PU": {
-      "Patch": null,
-      "Date": null,
+      "Patch": "5.0.0",
+      "Date": "2026-12-19",
       "HasPerf": true,
-      "IsPTUOnly": true,
+      "IsPTUOnly": false,
       "IsPTUBuyOnly": false,
       "Buy": null
     }
@@ -5569,7 +5569,7 @@
       "Url": null
     },
     "ProgressTracker": {
-      "Status": "NextPatch",
+      "Status": "Released",
       "Patch": "5.0.0",
       "IsOnPT": false,
       "ID": null
@@ -5582,9 +5582,9 @@
     },
     "PU": {
       "Patch": "5.0.0",
-      "Date": null,
+      "Date": "2026-12-19",
       "HasPerf": true,
-      "IsPTUOnly": true,
+      "IsPTUOnly": false,
       "IsPTUBuyOnly": false,
       "Buy": null
     }
@@ -5604,7 +5604,7 @@
       "Url": null
     },
     "ProgressTracker": {
-      "Status": "NextPatch",
+      "Status": "Released",
       "Patch": "5.0.0",
       "IsOnPT": false,
       "ID": null
@@ -5617,9 +5617,9 @@
     },
     "PU": {
       "Patch": "5.0.0",
-      "Date": null,
+      "Date": "2026-12-19",
       "HasPerf": true,
-      "IsPTUOnly": true,
+      "IsPTUOnly": false,
       "IsPTUBuyOnly": false,
       "Buy": null
     }
@@ -6749,7 +6749,7 @@
       "Url": null
     },
     "ProgressTracker": {
-      "Status": "NextPatch",
+      "Status": "Released",
       "Patch": "5.0.0",
       "IsOnPT": false,
       "ID": null
@@ -6762,9 +6762,9 @@
     },
     "PU": {
       "Patch": "5.0.0",
-      "Date": null,
+      "Date": "2026-12-19",
       "HasPerf": true,
-      "IsPTUOnly": true,
+      "IsPTUOnly": false,
       "IsPTUBuyOnly": false,
       "Buy": null
     }
